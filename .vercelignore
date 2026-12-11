@@ -1,0 +1,11 @@
+.git
+node_modules
+.env
+.env.*
+data
+uploads
+*.sqlite
+*.db
+render.yaml
+SITAP_Blueprint_Struktur_Web.docx
+SITAP_Dokumen_Konseptual.docx
