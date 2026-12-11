@@ -948,7 +948,9 @@ app.get('/api/maintenance/cleanup', async (req, res) => {
   const deleted = await cleanupExpiredDemoData();
   res.json({ ok: true, deletedRows: deleted });
 });
-
+app.get('/', (_req, res) => {
+  res.redirect(302, '/index.html');
+});
 // Local development only. Vercel serves public/** as static CDN assets and ignores express.static.
 if (!process.env.VERCEL) {
   app.use(express.static(PUBLIC_DIR, { extensions: ['html'], maxAge: '1h' }));
